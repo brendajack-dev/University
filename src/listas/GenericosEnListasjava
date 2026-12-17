@@ -15,7 +15,5 @@ public class GenericosEnListas {
         for(String elemento: miLista){
             System.out.println("Dia de la semana: " + elemento );
         }
-
-
     }
 }
